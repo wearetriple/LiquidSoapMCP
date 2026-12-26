@@ -29,6 +29,10 @@ const DOC_HOST = "https://www.liquidsoap.info";
 // Known Liquidsoap versions, newest first. The newest entry becomes the default.
 // Doc path is derived as `doc-<version>` — no need to repeat it per entry.
 const KNOWN_VERSIONS = [
+  "2.4.7",
+  "2.4.6",
+  "2.4.5",
+  "2.4.4",
   "2.4.3",
   "2.4.2",
   "2.4.1",
